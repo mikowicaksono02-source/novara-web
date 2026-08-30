@@ -3,430 +3,619 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NOVARA | Business Solutions for Your Growth</title>
+    <title>NOVARA — Business Solutions for Your Growth</title>
+    <meta name="description" content="NOVARA adalah Business Solutions Partner yang membantu UMKM dan pelaku bisnis untuk membangun, mengembangkan, hingga membuka peluang pasar ekspor.">
+    
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
     <!-- FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    
+
     <script>
         tailwind.config = {
             theme: {
                 extend: {
-                    colors: {
-                        dark: {
-                            900: '#050505',
-                            800: '#111111',
-                            700: '#1a1a1a',
-                        },
-                        brand: {
-                            neon: '#ccff00',
-                            neonHover: '#b3e600'
-                        }
-                    },
                     fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        heading: ['Space Grotesk', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        neon: '#CCFF00',
+                        dark: '#050505',
+                        darker: '#111111',
+                        card: 'rgba(255, 255, 255, 0.03)',
                     }
                 }
             }
         }
     </script>
+
     <style>
-        body {
-            background-color: #050505;
-            background-image: 
-                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-            background-size: 50px 50px;
+        body { background-color: #050505; color: #ffffff; }
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
         }
-        .glass-nav {
-            background: rgba(5, 5, 5, 0.8);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(204, 255, 0, 0.15);
         }
-        .card-hover {
-            transition: all 0.3s ease;
-        }
-        .card-hover:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px -10px rgba(204, 255, 0, 0.15);
-            border-color: rgba(204, 255, 0, 0.3);
-        }
-        .btn-neon {
-            box-shadow: 0 0 15px rgba(204, 255, 0, 0.3);
-            transition: all 0.3s ease;
-        }
-        .btn-neon:hover {
-            box-shadow: 0 0 25px rgba(204, 255, 0, 0.5);
-            transform: translateY(-2px);
+        .text-gradient {
+            background: linear-gradient(to right, #ffffff, #a3a3a3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
     </style>
 </head>
-<body class="text-gray-300 font-sans antialiased overflow-x-hidden selection:bg-brand-neon selection:text-black">
+<body class="antialiased selection:bg-neon selection:text-black">
 
-    <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/6287866354438" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-50 bg-brand-neon text-black p-4 rounded-full shadow-[0_0_20px_rgba(204,255,0,0.4)] hover:bg-white hover:scale-110 transition-all duration-300 flex items-center justify-center w-14 h-14" aria-label="WhatsApp Kami">
-        <i class="fab fa-whatsapp text-3xl"></i>
-    </a>
-
-    <!-- 1. NAVIGATION BAR -->
-    <nav class="fixed w-full z-40 glass-nav transition-all duration-300">
+    <!-- Sticky Navigation -->
+    <nav class="fixed w-full z-50 glass border-b border-white/10 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 <div class="flex-shrink-0">
-                    <a href="#home" class="font-heading text-2xl font-bold tracking-widest text-white">
-                        NOVARA<span class="text-brand-neon">.</span>
-                    </a>
+                    <a href="#" class="text-2xl font-bold tracking-tighter text-white">NOVA<span class="text-neon">RA.</span></a>
                 </div>
                 <div class="hidden md:flex space-x-8 items-center">
-                    <a href="#home" class="text-sm font-medium text-white hover:text-brand-neon transition-colors">Home</a>
-                    <a href="#tentang" class="text-sm font-medium text-gray-400 hover:text-brand-neon transition-colors">Tentang Kami</a>
-                    <a href="#layanan" class="text-sm font-medium text-gray-400 hover:text-brand-neon transition-colors">Layanan</a>
-                    <a href="#komunitas" class="text-sm font-medium text-gray-400 hover:text-brand-neon transition-colors">Komunitas</a>
-                    <a href="#kontak" class="text-sm font-medium text-gray-400 hover:text-brand-neon transition-colors">Kontak</a>
-                    
-                    <a href="https://wa.me/6287866354438" target="_blank" class="bg-brand-neon hover:bg-brand-neonHover text-black font-semibold text-sm px-6 py-2.5 rounded-full transition-all duration-300 btn-neon">
-                        Hubungi Kami
-                    </a>
+                    <a href="#home" class="text-gray-300 hover:text-neon text-sm font-medium transition-colors">Home</a>
+                    <a href="#tentang" class="text-gray-300 hover:text-neon text-sm font-medium transition-colors">Tentang Kami</a>
+                    <a href="#business" class="text-gray-300 hover:text-neon text-sm font-medium transition-colors">Business & UMKM</a>
+                    <a href="#export" class="text-gray-300 hover:text-neon text-sm font-medium transition-colors">Export Solutions</a>
+                    <a href="#komunitas" class="text-gray-300 hover:text-neon text-sm font-medium transition-colors">Komunitas</a>
+                    <a href="https://wa.me/6287866354438" target="_blank" class="bg-neon text-black px-5 py-2 rounded-full font-bold text-sm hover:bg-white transition-all transform hover:scale-105">Kontak WA</a>
                 </div>
-                <!-- Mobile Menu Button -->
+                <!-- Mobile menu button -->
                 <div class="md:hidden flex items-center">
-                    <button id="mobile-btn" class="text-gray-300 hover:text-white">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
                         <i class="fas fa-bars text-2xl"></i>
                     </button>
                 </div>
             </div>
         </div>
-        <!-- Mobile Menu Panel -->
-        <div id="mobile-menu" class="hidden md:hidden bg-dark-800 border-b border-dark-700">
-            <div class="px-4 pt-2 pb-6 space-y-2">
-                <a href="#home" class="block px-3 py-2 text-white font-medium rounded-md hover:bg-dark-700">Home</a>
-                <a href="#tentang" class="block px-3 py-2 text-gray-400 font-medium rounded-md hover:bg-dark-700 hover:text-brand-neon">Tentang Kami</a>
-                <a href="#layanan" class="block px-3 py-2 text-gray-400 font-medium rounded-md hover:bg-dark-700 hover:text-brand-neon">Layanan</a>
-                <a href="#komunitas" class="block px-3 py-2 text-gray-400 font-medium rounded-md hover:bg-dark-700 hover:text-brand-neon">Komunitas</a>
-                <a href="https://wa.me/6287866354438" target="_blank" class="block text-center mt-4 bg-brand-neon text-black font-semibold px-4 py-3 rounded-full">Hubungi Kami</a>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass border-t border-white/10">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-gray-300 hover:text-neon font-medium">Home</a>
+                <a href="#tentang" class="block px-3 py-2 text-gray-300 hover:text-neon font-medium">Tentang Kami</a>
+                <a href="#business" class="block px-3 py-2 text-gray-300 hover:text-neon font-medium">Business & UMKM</a>
+                <a href="#export" class="block px-3 py-2 text-gray-300 hover:text-neon font-medium">Export Solutions</a>
+                <a href="#komunitas" class="block px-3 py-2 text-gray-300 hover:text-neon font-medium">Komunitas</a>
             </div>
         </div>
     </nav>
 
-    <!-- 2. HERO SECTION -->
-    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 flex items-center min-h-screen overflow-hidden">
-        <div class="absolute inset-0 lg:hidden opacity-10">
-            <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Global Export" class="w-full h-full object-cover">
+    <!-- HERO SECTION -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-20">
+            <!-- Business/Growth Abstract Background -->
+            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Business Growth Background" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/80 to-transparent"></div>
         </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-block py-1 px-3 rounded-full border border-neon/30 bg-neon/10 text-neon text-xs font-bold tracking-wider mb-6">
+                BUSINESS SOLUTIONS FOR YOUR GROWTH
+            </div>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-6 leading-tight">
+                BANGUN BISNIS. <br/>
+                KEMBANGKAN BRAND. <br/>
+                <span class="text-neon">BUKA PELUANG LEBIH LUAS.</span>
+            </h1>
+            <p class="mt-4 max-w-2xl text-lg md:text-xl text-gray-400 mx-auto mb-10">
+                NOVARA menyediakan berbagai solusi untuk membantu bisnis membangun fondasi, memperkuat identitas, meningkatkan kehadiran digital, hingga membuka peluang menuju pasar yang lebih luas.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#business" class="w-full sm:w-auto px-8 py-4 bg-transparent border-2 border-neon text-neon hover:bg-neon hover:text-black rounded-full font-bold transition-all text-sm text-center">
+                    <i class="fas fa-store mr-2"></i> SOLUSI BISNIS & UMKM
+                </a>
+                <a href="#export" class="w-full sm:w-auto px-8 py-4 bg-transparent border-2 border-white text-white hover:bg-white hover:text-black rounded-full font-bold transition-all text-sm text-center">
+                    <i class="fas fa-globe mr-2"></i> SOLUSI EKSPOR
+                </a>
+            </div>
+            <div class="mt-6">
+                <a href="https://wa.me/6287866354438" target="_blank" class="inline-flex items-center text-gray-300 hover:text-neon transition-colors text-sm font-semibold underline underline-offset-4">
+                    <i class="fab fa-whatsapp text-lg mr-2"></i> KONSULTASI SEKARANG
+                </a>
+            </div>
+        </div>
+    </section>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div class="text-center lg:text-left">
-                    <div class="inline-flex items-center space-x-2 bg-dark-800 border border-dark-700 rounded-full px-4 py-2 mb-8">
-                        <span class="w-2 h-2 rounded-full bg-brand-neon animate-pulse"></span>
-                        <span class="text-xs sm:text-sm font-medium text-gray-300">Business Solutions for Your Growth</span>
+    <!-- TENTANG NOVARA (START-BUILD-GROW-EXPAND) -->
+    <section id="tentang" class="py-20 bg-darker">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">SOLUSI UNTUK <span class="text-neon">BISNIS YANG INGIN TUMBUH</span></h2>
+                <p class="text-gray-400 leading-relaxed">
+                    NOVARA hadir sebagai Business Solutions Partner untuk membantu pelaku usaha membangun bisnis yang lebih profesional. Mulai dari kebutuhan legalitas, branding, desain bisnis, konten media sosial, hingga solusi untuk membuka peluang menuju pasar ekspor.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- START -->
+                <div class="glass p-8 rounded-2xl hover:border-neon/50 transition-all group">
+                    <div class="w-14 h-14 bg-neon/10 rounded-xl flex items-center justify-center text-neon text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-rocket"></i>
                     </div>
-                    
-                    <h1 class="font-heading text-4xl sm:text-6xl font-bold text-white tracking-tight leading-[1.1] mb-6">
-                        BANGUN BISNIS.<br>
-                        SIAP MENUJU <span class="text-brand-neon">PASAR GLOBAL.</span>
-                    </h1>
-                    
-                    <p class="text-base sm:text-lg text-gray-400 mb-10 leading-relaxed max-w-xl mx-auto lg:mx-0">
-                        NOVARA membantu bisnis membangun identitas, memperkuat legalitas, menampilkan produk secara profesional, hingga mempersiapkan kebutuhan untuk membuka peluang ke pasar ekspor.
+                    <h3 class="text-xl font-bold mb-3 text-white">START</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Membangun fondasi bisnis melalui kebutuhan legalitas dan persiapan awal usaha.
                     </p>
-                    
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 sm:gap-6">
-                        <a href="https://wa.me/6287866354438" target="_blank" class="w-full sm:w-auto bg-brand-neon text-black font-semibold px-8 py-4 rounded-full flex items-center justify-center btn-neon text-sm uppercase tracking-wide">
-                            <i class="fab fa-whatsapp mr-2 text-lg"></i> Hubungi NOVARA
-                        </a>
-                        <a href="https://chat.whatsapp.com/IDvxnIJJbaFFkzq7dxuY82" target="_blank" class="w-full sm:w-auto bg-dark-800 hover:bg-dark-700 text-white border border-dark-700 hover:border-gray-500 font-semibold px-8 py-4 rounded-full transition-all duration-300 flex items-center justify-center text-sm uppercase tracking-wide">
-                            <i class="fas fa-rocket mr-2 text-brand-neon"></i> Join Komunitas
-                        </a>
-                    </div>
                 </div>
-
-                <div class="hidden lg:block relative h-[600px] w-full rounded-3xl overflow-hidden border border-dark-700 shadow-[0_0_50px_rgba(204,255,0,0.1)] group">
-                    <div class="absolute inset-0 bg-brand-neon/10 mix-blend-overlay z-10 transition-opacity duration-500 group-hover:opacity-0"></div>
-                    <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Kapal Kargo Ekspor" class="w-full h-full object-cover brightness-[0.6] contrast-125 grayscale-[30%] group-hover:brightness-[0.8] group-hover:scale-105 transition-all duration-700">
-                    
-                    <div class="absolute bottom-8 left-8 z-20 bg-dark-900/80 backdrop-blur-md border border-dark-700 p-4 rounded-2xl flex items-center gap-4">
-                        <div class="w-12 h-12 bg-brand-neon/20 rounded-full flex items-center justify-center text-brand-neon">
-                            <i class="fas fa-ship text-xl"></i>
-                        </div>
-                        <div>
-                            <p class="text-white font-bold font-heading">Global Network</p>
-                            <p class="text-gray-400 text-xs">Ready for Export</p>
-                        </div>
+                <!-- BUILD -->
+                <div class="glass p-8 rounded-2xl hover:border-neon/50 transition-all group">
+                    <div class="w-14 h-14 bg-neon/10 rounded-xl flex items-center justify-center text-neon text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-palette"></i>
                     </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">BUILD</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Membangun identitas dan tampilan bisnis agar lebih profesional di mata klien.
+                    </p>
+                </div>
+                <!-- GROW -->
+                <div class="glass p-8 rounded-2xl hover:border-neon/50 transition-all group">
+                    <div class="w-14 h-14 bg-neon/10 rounded-xl flex items-center justify-center text-neon text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">GROW</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Meningkatkan kebutuhan promosi dan kehadiran bisnis di media sosial.
+                    </p>
+                </div>
+                <!-- EXPAND -->
+                <div class="glass p-8 rounded-2xl hover:border-neon/50 transition-all group">
+                    <div class="w-14 h-14 bg-neon/10 rounded-xl flex items-center justify-center text-neon text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">EXPAND</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Membuka peluang pasar yang lebih luas, termasuk menuju pasar internasional.
+                    </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 3. TENTANG NOVARA -->
-    <section id="tentang" class="py-24 relative z-10 border-t border-dark-800">
+    <!-- SECTION 1: BUSINESS & UMKM SOLUTIONS -->
+    <section id="business" class="py-20 relative border-t border-white/5">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                <div class="col-span-1 lg:col-span-5 relative">
-                    <div class="mb-8">
-                        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mb-4">Solusi untuk Bisnis<br><span class="text-brand-neon">yang Siap Berkembang.</span></h2>
-                        <p class="text-gray-400 leading-relaxed text-sm sm:text-base">
-                            NOVARA hadir untuk membantu pelaku usaha membangun fondasi bisnis yang lebih profesional, membuka peluang logistik dan pasar internasional secara nyata.
+            <div class="text-center mb-16">
+                <span class="text-neon font-bold tracking-widest text-sm uppercase">Layanan Kami</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4">🏪 SOLUSI UNTUK <span class="text-neon">BISNIS & UMKM</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Membantu bisnis baru maupun bisnis yang sudah berjalan untuk tampil lebih profesional dan siap berkembang.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Legal -->
+                <div class="glass p-8 rounded-2xl border-t-4 border-t-neon">
+                    <h3 class="text-xl font-bold mb-6 flex items-center"><i class="fas fa-building text-neon mr-3"></i> BUSINESS & LEGAL</h3>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between items-center border-b border-white/10 pb-3">
+                            <span class="text-gray-300">Pembuatan NIB</span>
+                            <span class="font-bold text-white">Rp 250.000</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-3">
+                            <span class="text-gray-300">PT Perorangan</span>
+                            <span class="font-bold text-white">Rp 650.000</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Branding -->
+                <div class="glass p-8 rounded-2xl border-t-4 border-t-neon">
+                    <h3 class="text-xl font-bold mb-6 flex items-center"><i class="fas fa-bezier-curve text-neon mr-3"></i> BRANDING & DESIGN</h3>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">Company Profile</span><span class="font-bold">Rp 200.000</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">Katalog Produk</span><span class="font-bold">Rp 15.000<span class="text-xs font-normal text-gray-500">/hal</span></span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">Logo Design</span><span class="font-bold">Rp 125.000</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">Label Sticker</span><span class="font-bold">Rp 75.000</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">Buku Menu</span><span class="font-bold">Rp 75.000</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">Banner</span><span class="font-bold">Rp 100.000</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">Poster / Flyer</span><span class="font-bold">Rp 125.000</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div class="glass p-8 rounded-2xl border-t-4 border-t-neon relative overflow-hidden">
+                    <h3 class="text-xl font-bold mb-4 flex items-center"><i class="fas fa-hashtag text-neon mr-3"></i> SOCIAL MEDIA CONTENT</h3>
+                    <div class="bg-red-500/10 border border-red-500/20 rounded-lg p-3 mb-5">
+                        <p class="text-xs text-gray-300 leading-relaxed">
+                            <span class="text-red-400 font-bold">PENTING:</span> Pembuatan desain visual (feed) siap posting. <b>Hanya fokus desain konten.</b> Tidak termasuk admin akun, upload, atau social media management.
                         </p>
                     </div>
-                    <div class="relative h-64 sm:h-80 w-full rounded-3xl overflow-hidden border border-dark-700 mt-8 group">
-                        <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Logistik dan Kontainer" class="w-full h-full object-cover brightness-50 contrast-125 group-hover:brightness-75 group-hover:scale-105 transition-all duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-transparent to-transparent"></div>
-                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">1 Feed</span><span class="font-bold text-neon">Rp 25.000</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">5 Feed</span><span class="font-bold text-neon">Rp 100.000</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">10 Feed</span><span class="font-bold text-neon">Rp 175.000</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">15 Feed</span><span class="font-bold text-neon">Rp 225.000</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                            <span class="text-gray-300">30 Feed</span><span class="font-bold text-neon">Rp 400.000</span>
+                        </li>
+                    </ul>
                 </div>
-
-                <div class="col-span-1 lg:col-span-7 flex flex-col gap-6">
-                    <div class="bg-dark-800 border border-dark-700 p-8 rounded-3xl card-hover flex items-start gap-6">
-                        <div class="text-brand-neon text-4xl font-heading font-bold opacity-80 mt-1">01.</div>
-                        <div>
-                            <h3 class="text-xl font-bold text-white mb-2">Build Your Identity</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed">
-                                Membangun identitas bisnis melalui Logo, Branding, Company Profile, dan Katalog Produk yang profesional.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="bg-brand-neon p-8 rounded-3xl card-hover flex items-start gap-6 shadow-[0_10px_30px_rgba(204,255,0,0.15)]">
-                        <div class="text-black text-4xl font-heading font-bold opacity-80 mt-1">02.</div>
-                        <div>
-                            <h3 class="text-xl font-bold text-black mb-2">Strengthen Your Business</h3>
-                            <p class="text-neutral-900 text-sm leading-relaxed font-medium">
-                                Membantu kebutuhan legalitas dan persiapan bisnis agar memiliki struktur hukum yang kuat dan siap berkembang.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="bg-dark-800 border border-dark-700 p-8 rounded-3xl card-hover flex items-start gap-6">
-                        <div class="text-brand-neon text-4xl font-heading font-bold opacity-80 mt-1">03.</div>
-                        <div>
-                            <h3 class="text-xl font-bold text-white mb-2">Explore Global Opportunities</h3>
-                            <p class="text-gray-400 text-sm leading-relaxed">
-                                Membuka akses informasi, peluang pasar, Data Buyer, serta pemenuhan kebutuhan dokumen ekspor.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
 
-    <!-- 4. SECTION LAYANAN -->
-    <section id="layanan" class="py-24 border-t border-dark-800 relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <!-- SECTION 2: BUSINESS & UMKM PACKAGES -->
+    <section class="py-20 bg-darker">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white mb-4">Layanan <span class="text-brand-neon">NOVARA</span></h2>
-                <p class="text-gray-400 max-w-2xl mx-auto text-sm sm:text-base">Solusi untuk membantu bisnis Anda membangun fondasi, meningkatkan profesionalitas, dan membuka peluang pertumbuhan.</p>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">🎁 PAKET BUNDLE <span class="text-neon">BISNIS & UMKM</span></h2>
+                <p class="text-gray-400">Harga lebih hemat dengan paket lengkap untuk kebutuhan usaha Anda.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Service 1 -->
-                <div class="bg-dark-800 border border-dark-700 p-8 rounded-3xl card-hover flex flex-col h-full justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-full border border-dark-700 flex items-center justify-center text-brand-neon mb-6">
-                            <i class="fas fa-chart-bar"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-white mb-3">DATA BUYER EKSPOR</h3>
-                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Membantu Anda mendapatkan informasi Data Buyer berdasarkan komoditas dan pasar yang dituju.</p>
-                    </div>
-                    <a href="https://wa.me/6287866354438" target="_blank" class="inline-flex items-center text-brand-neon text-sm font-semibold hover:text-white transition-colors group">
-                        Tanya Data Buyer <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                <!-- Service 2 -->
-                <div class="bg-dark-800 border border-dark-700 p-8 rounded-3xl card-hover flex flex-col h-full justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-full border border-dark-700 flex items-center justify-center text-brand-neon mb-6">
-                            <i class="fas fa-file-export"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-white mb-3">ALL DOC LETTER EXPORT</h3>
-                        <p class="text-gray-400 text-sm mb-4 leading-relaxed">Membantu menyiapkan dokumen ekspor seperti:</p>
-                        <ul class="text-gray-500 text-xs mb-6 grid grid-cols-2 gap-2">
-                            <li>• Proforma Invoice</li>
-                            <li>• Commercial Invoice</li>
-                            <li>• Packing List</li>
-                            <li>• Draft LC / FCO</li>
-                            <li>• COO / Bill of Lading</li>
-                        </ul>
-                    </div>
-                    <a href="https://wa.me/6287866354438" target="_blank" class="inline-flex items-center text-brand-neon text-sm font-semibold hover:text-white transition-colors group">
-                        Konsultasikan Dokumen <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="bg-dark-800 border border-dark-700 p-8 rounded-3xl card-hover flex flex-col h-full justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-full border border-dark-700 flex items-center justify-center text-brand-neon mb-6">
-                            <i class="fas fa-building"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-white mb-3">COMPANY PROFILE</h3>
-                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Pembuatan Company Profile profesional untuk membantu bisnis tampil lebih terpercaya dan meyakinkan di mata mitra global.</p>
-                    </div>
-                    <a href="https://wa.me/6287866354438" target="_blank" class="inline-flex items-center text-brand-neon text-sm font-semibold hover:text-white transition-colors group">
-                        Konsultasi Sekarang <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                <!-- Service 4 -->
-                <div class="bg-dark-800 border border-dark-700 p-8 rounded-3xl card-hover flex flex-col h-full justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-full border border-dark-700 flex items-center justify-center text-brand-neon mb-6">
-                            <i class="fas fa-book-open"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-white mb-3">KATALOG PRODUK</h3>
-                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Pembuatan katalog produk profesional untuk menampilkan produk secara menarik dan siap digunakan untuk pemasaran.</p>
-                    </div>
-                    <a href="https://wa.me/6287866354438" target="_blank" class="inline-flex items-center text-brand-neon text-sm font-semibold hover:text-white transition-colors group">
-                        Konsultasi Sekarang <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                <!-- Service 5 -->
-                <div class="bg-dark-800 border border-dark-700 p-8 rounded-3xl card-hover flex flex-col h-full justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-full border border-dark-700 flex items-center justify-center text-brand-neon mb-6">
-                            <i class="fas fa-fingerprint"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-white mb-3">LOGO & BRANDING</h3>
-                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Membantu membangun identitas visual bisnis agar lebih profesional, eksklusif, dan mudah dikenali oleh target pasar.</p>
-                    </div>
-                    <a href="https://wa.me/6287866354438" target="_blank" class="inline-flex items-center text-brand-neon text-sm font-semibold hover:text-white transition-colors group">
-                        Konsultasi Sekarang <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-
-                <!-- Service 6 -->
-                <div class="bg-dark-800 border border-dark-700 p-8 rounded-3xl card-hover flex flex-col h-full justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-full border border-dark-700 flex items-center justify-center text-brand-neon mb-6">
-                            <i class="fas fa-stamp"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-white mb-3">LEGALITAS (PT Perorangan & NIB)</h3>
-                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Membantu kebutuhan proses pendirian PT Perorangan serta pengurusan Nomor Induk Berusaha (NIB) secara praktis.</p>
-                    </div>
-                    <a href="https://wa.me/6287866354438" target="_blank" class="inline-flex items-center text-brand-neon text-sm font-semibold hover:text-white transition-colors group">
-                        Konsultasi Sekarang <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. SECTION KOMUNITAS -->
-    <section id="komunitas" class="py-24 border-t border-dark-800">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-brand-neon rounded-[2.5rem] p-8 sm:p-14 text-center lg:text-left flex flex-col lg:flex-row items-center justify-between gap-10 relative overflow-hidden">
-                <div class="absolute inset-0 opacity-10" style="background-image: linear-gradient(#000 1px, transparent 1px), linear-gradient(90deg, #000 1px, transparent 1px); background-size: 20px 20px;"></div>
                 
-                <div class="lg:w-1/2 relative z-10">
-                    <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-black text-brand-neon mb-6">
-                        <i class="fas fa-globe text-2xl"></i>
+                <!-- Package 1 -->
+                <div class="glass rounded-2xl p-8 hover:-translate-y-2 transition-transform duration-300 flex flex-col h-full">
+                    <div class="mb-4">
+                        <span class="text-neon text-sm font-bold tracking-wider"><i class="fas fa-rocket mr-2"></i>STARTUP PACKAGE</span>
+                        <h3 class="text-3xl font-bold text-white mt-2">Rp 299.000</h3>
                     </div>
-                    <h2 class="font-heading text-3xl sm:text-4xl font-bold text-black mb-4">🌍 NOVARA |<br>Komunitas Bisnis & Ekspor</h2>
-                    <p class="text-neutral-800 text-sm sm:text-base font-medium mb-6">
-                        Bergabung bersama pelaku usaha, UMKM, calon eksportir, dan pelaku bisnis lainnya untuk berbagi informasi serta mendapatkan insight seputar bisnis dan perdagangan internasional.
-                    </p>
-                    <p class="text-xs text-neutral-700 font-bold max-w-sm mx-auto lg:mx-0">
-                        *Gratis bergabung untuk pelaku usaha, UMKM, dan siapa saja yang ingin berkembang.
-                    </p>
+                    <p class="text-xs text-gray-400 mb-6 h-10">Cocok untuk bisnis yang baru memulai dan membutuhkan identitas dasar.</p>
+                    <ul class="space-y-3 text-sm text-gray-300 mb-8 flex-grow">
+                        <li><i class="fas fa-check text-neon mr-2"></i>Logo Design</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Label Sticker</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Poster / Flyer</li>
+                    </ul>
+                    <a href="https://wa.me/6287866354438?text=Halo%20NOVARA,%20saya%20tertarik%20dengan%20Startup%20Package" target="_blank" class="block w-full py-3 text-center border border-neon text-neon rounded-lg font-bold hover:bg-neon hover:text-black transition-colors">Pilih Paket</a>
                 </div>
 
-                <div class="lg:w-1/2 relative z-10 w-full">
-                    <div class="bg-black rounded-3xl p-6 sm:p-8 shadow-2xl border border-neutral-800">
-                        <h3 class="text-white font-bold mb-4">Di dalam komunitas, Anda mendapatkan:</h3>
-                        <ul class="space-y-3 mb-8">
-                            <li class="flex items-start text-sm text-gray-400">
-                                <i class="fas fa-check text-brand-neon mt-1 mr-3"></i> Insight & informasi Data Buyer Ekspor
-                            </li>
-                            <li class="flex items-start text-sm text-gray-400">
-                                <i class="fas fa-check text-brand-neon mt-1 mr-3"></i> Peluang pasar internasional & Edukasi ekspor
-                            </li>
-                            <li class="flex items-start text-sm text-gray-400">
-                                <i class="fas fa-check text-brand-neon mt-1 mr-3"></i> Tips bisnis & Informasi legalitas
-                            </li>
-                            <li class="flex items-start text-sm text-gray-400">
-                                <i class="fas fa-check text-brand-neon mt-1 mr-3"></i> Branding & Update peluang terbaru
-                            </li>
-                        </ul>
-                        <a href="https://chat.whatsapp.com/IDvxnIJJbaFFkzq7dxuY82" target="_blank" class="block text-center w-full bg-brand-neon text-black font-bold py-4 rounded-full hover:bg-white transition-colors shadow-[0_0_15px_rgba(204,255,0,0.2)]">
-                            🚀 JOIN KOMUNITAS GRATIS
-                        </a>
+                <!-- Package 2 -->
+                <div class="glass rounded-2xl p-8 hover:-translate-y-2 transition-transform duration-300 flex flex-col h-full">
+                    <div class="mb-4">
+                        <span class="text-neon text-sm font-bold tracking-wider"><i class="fas fa-building mr-2"></i>BUSINESS FOUNDATION</span>
+                        <h3 class="text-3xl font-bold text-white mt-2">Rp 499.000</h3>
                     </div>
+                    <p class="text-xs text-gray-400 mb-6 h-10">Untuk usaha yang ingin memiliki fondasi bisnis & identitas profesional.</p>
+                    <ul class="space-y-3 text-sm text-gray-300 mb-8 flex-grow">
+                        <li><i class="fas fa-check text-neon mr-2"></i>NIB (Nomor Induk Berusaha)</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Logo Design</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Company Profile</li>
+                    </ul>
+                    <a href="https://wa.me/6287866354438?text=Halo%20NOVARA,%20saya%20tertarik%20dengan%20Business%20Foundation" target="_blank" class="block w-full py-3 text-center border border-neon text-neon rounded-lg font-bold hover:bg-neon hover:text-black transition-colors">Pilih Paket</a>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="glass rounded-2xl p-8 hover:-translate-y-2 transition-transform duration-300 flex flex-col h-full">
+                    <div class="mb-4">
+                        <span class="text-neon text-sm font-bold tracking-wider"><i class="fas fa-paint-brush mr-2"></i>BRANDING PACKAGE</span>
+                        <h3 class="text-3xl font-bold text-white mt-2">Rp 375.000</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 mb-6 h-10">Meningkatkan tampilan visual dan materi promosi fisik/digital.</p>
+                    <ul class="space-y-3 text-sm text-gray-300 mb-8 flex-grow">
+                        <li><i class="fas fa-check text-neon mr-2"></i>Logo Design</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Label Sticker</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Banner</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Poster / Flyer</li>
+                    </ul>
+                    <a href="https://wa.me/6287866354438?text=Halo%20NOVARA,%20saya%20tertarik%20dengan%20Branding%20Package" target="_blank" class="block w-full py-3 text-center border border-neon text-neon rounded-lg font-bold hover:bg-neon hover:text-black transition-colors">Pilih Paket</a>
+                </div>
+
+                <!-- Package 4 -->
+                <div class="glass rounded-2xl p-8 hover:-translate-y-2 transition-transform duration-300 flex flex-col h-full">
+                    <div class="mb-4">
+                        <span class="text-neon text-sm font-bold tracking-wider"><i class="fas fa-mobile-alt mr-2"></i>DIGITAL PRESENCE</span>
+                        <h3 class="text-3xl font-bold text-white mt-2">Rp 349.000</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 mb-6 h-10">Membangun tampilan profesional di media sosial dan promosi dasar.</p>
+                    <ul class="space-y-3 text-sm text-gray-300 mb-8 flex-grow">
+                        <li><i class="fas fa-check text-neon mr-2"></i>10 Social Media Content Design</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Poster / Flyer</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Banner</li>
+                    </ul>
+                    <a href="https://wa.me/6287866354438?text=Halo%20NOVARA,%20saya%20tertarik%20dengan%20Digital%20Presence" target="_blank" class="block w-full py-3 text-center border border-neon text-neon rounded-lg font-bold hover:bg-neon hover:text-black transition-colors">Pilih Paket</a>
+                </div>
+
+                <!-- Package 5 -->
+                <div class="glass rounded-2xl p-8 border border-neon/30 relative hover:-translate-y-2 transition-transform duration-300 flex flex-col h-full bg-neon/5">
+                    <div class="absolute top-0 right-0 bg-neon text-black text-[10px] font-bold px-3 py-1 rounded-bl-lg rounded-tr-xl">BEST SELLER</div>
+                    <div class="mb-4">
+                        <span class="text-neon text-sm font-bold tracking-wider"><i class="fas fa-chart-line mr-2"></i>BUSINESS GROWTH</span>
+                        <h3 class="text-3xl font-bold text-white mt-2">Rp 499.000</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 mb-6 h-10">Bisnis berjalan yang ingin meningkatkan branding dan alat promosi.</p>
+                    <ul class="space-y-3 text-sm text-gray-300 mb-8 flex-grow">
+                        <li><i class="fas fa-check text-neon mr-2"></i>Company Profile</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Katalog Produk (Maks 5 Hal)</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>10 Social Media Content Design</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Poster / Flyer</li>
+                    </ul>
+                    <a href="https://wa.me/6287866354438?text=Halo%20NOVARA,%20saya%20tertarik%20dengan%20Business%20Growth" target="_blank" class="block w-full py-3 text-center bg-neon text-black rounded-lg font-bold hover:bg-white transition-colors">Pilih Paket</a>
+                </div>
+
+                <!-- Package 6 -->
+                <div class="glass rounded-2xl p-8 border border-white/20 hover:-translate-y-2 transition-transform duration-300 flex flex-col h-full relative overflow-hidden">
+                    <div class="mb-4 relative z-10">
+                        <span class="text-white text-sm font-bold tracking-wider"><i class="fas fa-university mr-2"></i>BUSINESS PRO</span>
+                        <h3 class="text-3xl font-bold text-neon mt-2">Rp 999.000</h3>
+                    </div>
+                    <p class="text-xs text-gray-300 mb-6 h-10 relative z-10">Meningkatkan profesionalitas dan fondasi legalitas bisnis secara utuh.</p>
+                    <ul class="space-y-3 text-sm text-white mb-8 flex-grow relative z-10">
+                        <li><i class="fas fa-check text-neon mr-2"></i>PT Perorangan</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>NIB (Nomor Induk Berusaha)</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Logo Design</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Company Profile</li>
+                    </ul>
+                    <a href="https://wa.me/6287866354438?text=Halo%20NOVARA,%20saya%20tertarik%20dengan%20Business%20Pro" target="_blank" class="block w-full py-3 text-center border-2 border-neon text-white rounded-lg font-bold hover:bg-neon hover:text-black transition-colors relative z-10">Pilih Paket</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: EXPORT SOLUTIONS -->
+    <section id="export" class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-10">
+            <!-- Subtle Global/Map/Export background -->
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8ed7c66a87?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Export Logistics Background" class="w-full h-full object-cover grayscale">
+            <div class="absolute inset-0 bg-dark/90"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="bg-blue-500/20 text-blue-300 px-3 py-1 rounded-full text-xs font-bold tracking-wider border border-blue-500/30">JALUR SPESIALIS NOVARA</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4">🌍 SOLUSI UNTUK <span class="text-blue-400">PASAR EKSPOR</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Membantu pelaku usaha dan calon eksportir mempersiapkan kebutuhan krusial untuk membuka peluang menuju pasar internasional.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Data Buyer -->
+                <div class="glass p-8 rounded-2xl border-l-4 border-l-blue-500">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center"><i class="fas fa-users text-blue-400 mr-3"></i> DATA BUYER EKSPOR</h3>
+                    <div class="space-y-4">
+                        <div class="bg-dark/50 p-4 rounded-lg border border-white/5">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="font-bold text-white">🔹 PAKET STARTER</span>
+                                <span class="text-blue-400 font-bold">Rp 75.000</span>
+                            </div>
+                            <p class="text-sm text-gray-400">Mendapatkan 15 Data Buyer</p>
+                        </div>
+                        <div class="bg-dark/50 p-4 rounded-lg border border-white/5">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="font-bold text-white">🔹 PAKET BUSINESS</span>
+                                <span class="text-blue-400 font-bold">Rp 100.000</span>
+                            </div>
+                            <p class="text-sm text-gray-400">Mendapatkan 40 Data Buyer</p>
+                        </div>
+                        <div class="bg-blue-900/20 p-4 rounded-lg border border-blue-500/30">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-bold text-white text-lg">👑 PAKET VIP</span>
+                                <span class="text-neon font-bold">Rp 150.000 <span class="text-xs text-gray-400">/ BULAN</span></span>
+                            </div>
+                            <ul class="text-sm text-gray-300 space-y-1">
+                                <li>- Request Data Buyer berbagai komoditas</li>
+                                <li>- Update 5 Data Buyer setiap hari (Senin–Jumat)</li>
+                                <li>- Akses selama 1 bulan</li>
+                                <li>- Bonus masuk Grup VIP</li>
+                                <li>- Mendapatkan materi khusus seputar ekspor</li>
+                            </ul>
+                        </div>
+                        <div class="bg-green-500/10 border border-green-500/30 rounded-lg p-3 mt-4 text-center">
+                            <p class="text-xs text-gray-300"><span class="text-neon font-bold">🎁 BONUS SETIAP PEMBELIAN:</span> Mendapatkan contoh/template penulisan email untuk menghubungi buyer.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Docs & CTA -->
+                <div class="flex flex-col gap-6">
+                    <div class="glass p-8 rounded-2xl border-l-4 border-l-blue-500 flex-grow">
+                        <h3 class="text-2xl font-bold mb-4 flex items-center"><i class="fas fa-file-invoice text-blue-400 mr-3"></i> ALL DOC LETTER EXPORT</h3>
+                        <p class="text-sm text-gray-400 mb-4">Menyediakan kebutuhan dokumen ekspor seperti:</p>
+                        <div class="grid grid-cols-2 gap-2 text-sm text-gray-300 mb-6">
+                            <div>✓ Proforma Invoice</div>
+                            <div>✓ Commercial Invoice</div>
+                            <div>✓ Packing List</div>
+                            <div>✓ Draft LC</div>
+                            <div>✓ FCO</div>
+                            <div>✓ COO</div>
+                            <div>✓ Bill of Lading</div>
+                            <div>✓ Contract</div>
+                            <div class="col-span-2 text-gray-500 italic mt-1">Dan dokumen ekspor lainnya...</div>
+                        </div>
+                        <div class="pt-4 border-t border-white/10">
+                            <p class="text-sm text-gray-400">Harga mulai dari:</p>
+                            <p class="text-2xl font-bold text-white mt-1">Rp 200.000</p>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/6287866354438?text=Halo%20NOVARA,%20saya%20ingin%20konsultasi%20kebutuhan%20Ekspor" target="_blank" class="glass p-6 rounded-2xl flex items-center justify-between hover:bg-white hover:text-black transition-colors group cursor-pointer border-blue-500/30">
+                        <div>
+                            <h4 class="font-bold text-lg group-hover:text-black">Konsultasi Kebutuhan Ekspor</h4>
+                            <p class="text-xs text-gray-400 group-hover:text-gray-700 mt-1">Hubungi tim kami via WhatsApp</p>
+                        </div>
+                        <div class="w-12 h-12 bg-blue-500/20 group-hover:bg-black rounded-full flex items-center justify-center transition-colors">
+                            <i class="fab fa-whatsapp text-2xl group-hover:text-neon"></i>
+                        </div>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 6. CALL TO ACTION SECTION -->
-    <section class="py-32 relative text-center border-t border-dark-800">
-        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <h2 class="font-heading text-4xl sm:text-5xl font-bold text-white mb-6">
-                SIAP MEMBANGUN BISNIS ANDA <span class="text-brand-neon">LEBIH PROFESIONAL?</span>
-            </h2>
-            <p class="text-gray-400 text-base sm:text-lg mb-10">
-                Konsultasikan kebutuhan bisnis, branding, legalitas, maupun persiapan ekspor Anda bersama NOVARA hari ini.
-            </p>
-            <a href="https://wa.me/6287866354438" target="_blank" class="inline-flex items-center justify-center bg-brand-neon text-black font-bold text-sm sm:text-base px-10 py-5 rounded-full transition-all duration-300 btn-neon uppercase tracking-wider">
-                <i class="fab fa-whatsapp text-xl mr-3"></i> HUBUNGI NOVARA SEKARANG
+    <!-- SECTION 4: EXPORT PACKAGES -->
+    <section class="py-20 bg-darker border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">🚢 PAKET BUNDLE <span class="text-blue-400">EXPORT</span></h2>
+                <p class="text-gray-400">Persiapan komprehensif untuk menembus pasar global.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Export 1 -->
+                <div class="glass rounded-2xl p-8 hover:-translate-y-2 transition-transform duration-300 border-t-2 border-t-blue-500/50">
+                    <div class="mb-4">
+                        <span class="text-blue-400 text-sm font-bold tracking-wider"><i class="fas fa-seedling mr-2"></i>EXPORT READY</span>
+                        <h3 class="text-3xl font-bold text-white mt-2">Rp 325.000</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 mb-6 h-12">Untuk bisnis yang mulai mempersiapkan profil & materi penawaran ke buyer.</p>
+                    <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                        <li><i class="fas fa-check text-blue-400 mr-2"></i>Company Profile</li>
+                        <li><i class="fas fa-check text-blue-400 mr-2"></i>Katalog Produk (Maks 5 Hal)</li>
+                        <li><i class="fas fa-check text-blue-400 mr-2"></i>40 Data Buyer</li>
+                        <li><i class="fas fa-gift text-neon mr-2"></i>Bonus Template Email Buyer</li>
+                    </ul>
+                    <a href="https://wa.me/6287866354438?text=Halo%20NOVARA,%20saya%20tertarik%20dengan%20Paket%20Export%20Ready" target="_blank" class="block w-full py-3 text-center border border-blue-400 text-blue-400 rounded-lg font-bold hover:bg-blue-500 hover:text-white transition-colors mt-auto">Pilih Paket</a>
+                </div>
+
+                <!-- Export 2 -->
+                <div class="glass rounded-2xl p-8 hover:-translate-y-2 transition-transform duration-300 border-t-2 border-t-blue-500 bg-blue-900/10">
+                    <div class="mb-4">
+                        <span class="text-blue-400 text-sm font-bold tracking-wider"><i class="fas fa-ship mr-2"></i>EXPORT PROFESSIONAL</span>
+                        <h3 class="text-3xl font-bold text-white mt-2">Rp 499.000</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 mb-6 h-12">Mempersiapkan kebutuhan pemasaran dan dokumen ekspor secara profesional.</p>
+                    <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                        <li><i class="fas fa-check text-blue-400 mr-2"></i>Company Profile</li>
+                        <li><i class="fas fa-check text-blue-400 mr-2"></i>Katalog Produk (Maks 5 Hal)</li>
+                        <li><i class="fas fa-check text-blue-400 mr-2"></i>40 Data Buyer</li>
+                        <li><i class="fas fa-check text-blue-400 mr-2"></i>All Doc Letter Export</li>
+                        <li><i class="fas fa-gift text-neon mr-2"></i>Bonus Template Email Buyer</li>
+                    </ul>
+                    <a href="https://wa.me/6287866354438?text=Halo%20NOVARA,%20saya%20tertarik%20dengan%20Paket%20Export%20Professional" target="_blank" class="block w-full py-3 text-center bg-blue-500 text-white rounded-lg font-bold hover:bg-blue-400 transition-colors mt-auto">Pilih Paket</a>
+                </div>
+
+                <!-- Export 3 -->
+                <div class="glass rounded-2xl p-8 hover:-translate-y-2 transition-transform duration-300 border-t-2 border-t-neon relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-neon text-black text-[10px] font-bold px-3 py-1 rounded-bl-lg">ULTIMATE</div>
+                    <div class="mb-4">
+                        <span class="text-neon text-sm font-bold tracking-wider"><i class="fas fa-globe mr-2"></i>GLOBAL BUSINESS</span>
+                        <h3 class="text-3xl font-bold text-white mt-2">Rp 1.199.000</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 mb-6 h-12">Mempersiapkan fondasi usaha utuh sekaligus membuka peluang pasar internasional.</p>
+                    <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                        <li><i class="fas fa-check text-neon mr-2"></i>NIB & PT Perorangan</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Company Profile & Katalog (5 Hal)</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>Paket VIP Data Buyer (1 Bulan)</li>
+                        <li><i class="fas fa-check text-neon mr-2"></i>All Doc Letter Export</li>
+                        <li><i class="fas fa-gift text-neon mr-2"></i>Bonus Template Email Buyer</li>
+                    </ul>
+                    <a href="https://wa.me/6287866354438?text=Halo%20NOVARA,%20saya%20tertarik%20dengan%20Paket%20Global%20Business" target="_blank" class="block w-full py-3 text-center border-2 border-neon text-white rounded-lg font-bold hover:bg-neon hover:text-black transition-colors mt-auto">Pilih Paket</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BIG CTA SECTION -->
+    <section class="py-24 relative overflow-hidden bg-neon">
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-black mb-4">MULAI DARI KEBUTUHAN BISNIS ANDA</h2>
+            <p class="text-gray-800 text-lg mb-10 font-medium">Apapun tahap bisnis Anda, NOVARA siap membantu menemukan solusi yang sesuai.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-8">
+                <a href="#business" class="w-full sm:w-auto px-8 py-4 bg-black text-white rounded-full font-bold hover:bg-gray-900 transition-all text-sm shadow-xl flex items-center justify-center">
+                    🏪 SAYA INGIN MENGEMBANGKAN BISNIS
+                </a>
+                <a href="#export" class="w-full sm:w-auto px-8 py-4 bg-white text-black border-2 border-black rounded-full font-bold hover:bg-gray-100 transition-all text-sm shadow-xl flex items-center justify-center">
+                    🌍 SAYA INGIN MEMULAI EKSPOR
+                </a>
+            </div>
+            
+            <a href="https://wa.me/6287866354438" target="_blank" class="inline-flex items-center text-black hover:text-gray-700 transition-colors text-base font-extrabold underline underline-offset-4">
+                <i class="fab fa-whatsapp text-xl mr-2"></i> KONSULTASI DENGAN NOVARA
             </a>
         </div>
     </section>
 
-    <!-- 7. FOOTER -->
-    <footer id="kontak" class="bg-dark-900 border-t border-dark-800 pt-16 pb-8">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-10 mb-16">
-                <div>
-                    <span class="font-heading text-3xl font-bold tracking-widest text-white block mb-2">NOVARA<span class="text-brand-neon">.</span></span>
-                    <p class="text-sm text-gray-500 font-medium">Business Solutions for Your Growth.</p>
-                </div>
-                
-                <div class="flex flex-wrap gap-x-8 gap-y-4">
-                    <a href="#home" class="text-sm text-gray-400 hover:text-brand-neon transition-colors">Home</a>
-                    <a href="#tentang" class="text-sm text-gray-400 hover:text-brand-neon transition-colors">Tentang Kami</a>
-                    <a href="#layanan" class="text-sm text-gray-400 hover:text-brand-neon transition-colors">Layanan</a>
-                    <a href="#komunitas" class="text-sm text-gray-400 hover:text-brand-neon transition-colors">Komunitas</a>
-                </div>
+    <!-- KOMUNITAS SECTION -->
+    <section id="komunitas" class="py-20 bg-dark">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <div class="w-20 h-20 bg-neon/10 rounded-full flex items-center justify-center mx-auto mb-6 neon-glow">
+                <i class="fab fa-whatsapp text-4xl text-neon"></i>
+            </div>
+            <h2 class="text-3xl font-bold mb-4">🌍 NOVARA | <span class="text-white">KOMUNITAS BISNIS & EKSPOR</span></h2>
+            <p class="text-gray-400 mb-8 max-w-2xl mx-auto">
+                Komunitas untuk pelaku usaha, UMKM, calon eksportir, dan pelaku bisnis yang ingin mendapatkan informasi seputar bisnis, pengembangan usaha, dan peluang pasar internasional.
+            </p>
+            <a href="https://chat.whatsapp.com/IDvxnIJJbaFFkzq7dxuY82" target="_blank" class="inline-block px-8 py-4 bg-neon text-black rounded-full font-bold hover:bg-white hover:scale-105 transition-all shadow-lg">
+                <i class="fas fa-rocket mr-2"></i> JOIN KOMUNITAS GRATIS
+            </a>
+        </div>
+    </section>
 
-                <div class="flex items-center space-x-4">
-                    <a href="https://wa.me/6287866354438" target="_blank" class="w-10 h-10 rounded-full bg-dark-800 border border-dark-700 flex items-center justify-center text-gray-400 hover:text-brand-neon hover:border-brand-neon transition-all">
-                        <i class="fab fa-whatsapp"></i>
-                    </a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-dark-800 border border-dark-700 flex items-center justify-center text-gray-400 hover:text-brand-neon hover:border-brand-neon transition-all">
-                        <i class="fab fa-facebook-f"></i>
-                    </a>
+    <!-- FOOTER -->
+    <footer class="bg-darker pt-16 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-4">NOVA<span class="text-neon">RA.</span></h3>
+                    <p class="text-gray-400 text-sm">Business Solutions for Your Growth.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Navigasi</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#home" class="hover:text-neon transition-colors">Home</a></li>
+                        <li><a href="#tentang" class="hover:text-neon transition-colors">Tentang Kami</a></li>
+                        <li><a href="#business" class="hover:text-neon transition-colors">Business & UMKM</a></li>
+                        <li><a href="#export" class="hover:text-neon transition-colors">Export Solutions</a></li>
+                        <li><a href="#komunitas" class="hover:text-neon transition-colors">Komunitas</a></li>
+                        <li><a href="https://wa.me/6287866354438" class="hover:text-neon transition-colors">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Kontak Kami</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center"><i class="fab fa-whatsapp mr-3 text-neon"></i> +62 878-6635-4438</li>
+                        <li class="flex items-center"><i class="fab fa-facebook mr-3 text-neon"></i> Novara Indonesia</li>
+                        <li class="flex items-center"><i class="fas fa-globe mr-3 text-neon"></i> <a href="https://novarabusiness.netlify.app/" target="_blank" class="hover:text-neon">novarabusiness.netlify.app</a></li>
+                    </ul>
                 </div>
             </div>
-            
-            <div class="border-t border-dark-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-600">
-                <p>&copy; 2026 NOVARA. All Rights Reserved.</p>
-                <div class="flex items-center space-x-2">
-                    <span>Novara Indonesia</span>
-                    <span class="w-1 h-1 rounded-full bg-brand-neon"></span>
-                    <span>+62 878-6635-4438</span>
-                </div>
+            <div class="text-center border-t border-white/10 pt-8 text-xs text-gray-600">
+                &copy; 2026 NOVARA. All rights reserved.
             </div>
         </div>
     </footer>
 
+    <!-- FLOATING WA BUTTON -->
+    <a href="https://wa.me/6287866354438" target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-lg hover:scale-110 transition-transform z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Mobile Menu Script -->
     <script>
-        const btn = document.getElementById('mobile-btn');
-        const menu = document.getElementById('mobile-menu');
-        
-        btn.addEventListener('click', () => {
-            menu.classList.toggle('hidden');
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+            }
         });
 
-        document.querySelectorAll('#mobile-menu a').forEach(link => {
+        // Close mobile menu when clicking a link
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(link => {
             link.addEventListener('click', () => {
-                menu.classList.add('hidden');
+                document.getElementById('mobile-menu').classList.add('hidden');
             });
         });
     </script>
